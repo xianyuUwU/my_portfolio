@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A bookshelf of creative projects and experiments.">
+  <title>Projects | Creative Sketchbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Story+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/projects.css">
+  <script src="js/projects.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">SW<span>✳</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">HOME</a>
+      <a class="active" href="projects.html">PROJECTS</a>
+      <a href="gallery.html">GALLERY</a>
+      <a href="characters.html">OC ARCHIVE</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">01 / THE PROJECT COLLECTION</p>
+      <h1>A shelf full of <span>ideas.</span></h1>
+      <p class="intro-copy">Little experiments, big ideas and things I've brought to life. Pick a book and take a closer look.</p>
+      <span class="hand-note">go on, have a browse ↘</span>
+    </section>
+
+    <section class="shelf-section" aria-labelledby="shelf-title">
+      <div class="shelf-topline">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2 id="shelf-title">Pick a project.</h2>
+        </div>
+        <div class="shelf-controls">
+          <button class="round-button" id="shelf-prev" type="button" aria-label="Scroll books left">←</button>
+          <button class="round-button" id="shelf-next" type="button" aria-label="Scroll books right">→</button>
+        </div>
+      </div>
+
+      <div class="shelf-window" id="shelf-window" tabindex="0" aria-label="Project bookshelf. Use arrow keys or scroll horizontally.">
+        <div class="bookshelf" id="bookshelf"></div>
+      </div>
+      <div class="shelf-wood" aria-hidden="true"></div>
+      <div class="shelf-caption">
+        <span>← SCROLL TO EXPLORE →</span>
+        <span id="book-count">A FEW THINGS I'VE MADE</span>
+      </div>
+    </section>
+
+    <section class="hint-row">
+      <span class="hint-star">✳</span>
+      <p>Hover over a book to peek. Click to pull it out.</p>
+      <span class="hint-star">✳</span>
+    </section>
+  </main>
+
+  <div class="book-modal" id="book-modal" aria-hidden="true">
+    <button class="modal-backdrop" type="button" data-close aria-label="Close project preview"></button>
+    <section class="pulled-book" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+      <div class="modal-cover" id="modal-cover">
+        <div class="cover-fallback" id="cover-fallback">
+          <span class="cover-kicker" id="modal-category"></span>
+          <h2 id="modal-title"></h2>
+          <span class="cover-year" id="modal-year"></span>
+        </div>
+      </div>
+      <div class="modal-info">
+        <p class="eyebrow">A LITTLE MORE ABOUT THIS PROJECT</p>
+        <h3 id="modal-subtitle"></h3>
+        <p id="modal-description"></p>
+        <div class="tag-list" id="modal-tags"></div>
+        <p class="modal-note">The full project journal — including inspiration, sketches, storyboards and development — can be added here later.</p>
+        <a class="text-link" id="project-link" href="#" hidden>OPEN PROJECT JOURNAL ↗</a>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <span>MADE WITH CURIOSITY ✳</span>
+    <a href="index.html">BACK HOME ↑</a>
+  </footer>
+</body>
+</html>
